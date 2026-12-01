@@ -23,18 +23,6 @@ const DATA = [
     ]
   },
   {
-    "emoji": "🕰️", "title": "PRE-CRISIS UNIVERSE", "kind": "era", "items": [
-      {"t": "The Fourth World by Jack Kirby", "lead": "", "n": "Cosmic imagination at full blast, introducing Darkseid and the eternal war between New Genesis and Apokolips.", "ev": false, "tier": "deep-cut", "p": 1536, "pn": "Omnibus"},
-      {"t": "The Legion of Super-Heroes: The Great Darkness Saga", "lead": "", "n": "Sweeping 31st-century space opera where dozens of futuristic heroes unite against a mysterious, all-powerful ancient evil.", "ev": false, "tier": "deep-cut"},
-      {"t": "Green Lantern/Green Arrow by Dennis O'Neil & Neal Adams", "lead": "", "n": "Groundbreaking cross-country road trip where an emerald space cop and a street-level rebel confront real-world social turmoil.", "ev": false, "tier": "deep-cut"},
-      {"t": "The New Teen Titans by Marv Wolfman & George Pérez (Vol. 1)", "lead": "", "n": "The powerhouse team-up that launched Raven, Starfire, and Cyborg into superstardom with soap-opera heart and cosmic stakes.", "ev": false, "tier": "recommended"},
-      {"t": "Teen Titans: The Judas Contract", "lead": "", "n": "Iconic, high-drama showdown pitting the Titans against Deathstroke and a shocking betrayal from within.", "ev": false, "tier": "recommended", "p": 560, "pn": "DC Finest"},
-      {"t": "Swamp Thing by Alan Moore", "lead": "", "n": "Poetic, terrifying gothic masterpiece that reinvented comic horror and introduced John Constantine to the DC Universe.", "ev": false, "tier": "deep-cut", "p": 208, "pn": "Book One"},
-      {"t": "Superman: Whatever Happened to the Man of Tomorrow?", "lead": "", "n": "Alan Moore's bittersweet, legendary farewell to the classic Silver Age Superman on the eve of the DC reboot.", "ev": false, "tier": "essential", "p": 127},
-      {"t": "Crisis on Infinite Earths", "lead": "Major DC reboot", "n": "Every hero across every parallel Earth unites in a desperate, reality-shattering war against the Anti-Monitor.", "ev": true, "tier": "essential", "p": 368}
-    ]
-  },
-  {
     "emoji": "🔥", "title": "ERA 2: CLASSIC MODERN AGE", "kind": "era", "items": [
       {"t": "Shazam!: The Power of Shazam! / Monster Society", "lead": "", "n": "Pure, golden-hearted magic capturing the timeless wonder of young Billy Batson speaking one word to become Earth's Mightiest Mortal.", "ev": false, "tier": "deep-cut"},
       {"t": "Legends", "lead": "", "n": "Darkseid turns the public against Earth's heroes, sparking the birth of the Suicide Squad and a brand-new Justice League.", "ev": false, "tier": "recommended", "p": 168},
@@ -57,6 +45,18 @@ const DATA = [
       {"t": "Nightwing by Chuck Dixon (Blüdhaven)", "lead": "", "n": "Dick Grayson sheds Robin's shadow, moves to gritty Blüdhaven, and builds his own legend while Gotham edges toward No Man's Land.", "ev": false, "tier": "recommended", "new": true, "p": 288, "pn": "Vol. 1"},
       {"t": "Superman: The Wedding Album", "lead": "", "n": "Decades of romance culminate in a heartfelt, star-studded celebration as Clark Kent and Lois Lane finally tie the knot.", "ev": false, "tier": "recommended", "p": 192},
       {"t": "Batman: No Man's Land", "lead": "", "n": "A cataclysmic earthquake cuts Gotham off from the U.S., turning the ruined city into a lawless turf war for the Bat-family.", "ev": false, "tier": "essential", "p": 544, "pn": "Vol. 1"}
+    ]
+  },
+  {
+    "emoji": "🕰️", "title": "PRE-CRISIS UNIVERSE", "kind": "precrisis", "items": [
+      {"t": "The Fourth World by Jack Kirby", "lead": "", "n": "Cosmic imagination at full blast, introducing Darkseid and the eternal war between New Genesis and Apokolips.", "ev": false, "tier": "deep-cut", "p": 1536, "pn": "Omnibus"},
+      {"t": "The Legion of Super-Heroes: The Great Darkness Saga", "lead": "", "n": "Sweeping 31st-century space opera where dozens of futuristic heroes unite against a mysterious, all-powerful ancient evil.", "ev": false, "tier": "deep-cut"},
+      {"t": "Green Lantern/Green Arrow by Dennis O'Neil & Neal Adams", "lead": "", "n": "Groundbreaking cross-country road trip where an emerald space cop and a street-level rebel confront real-world social turmoil.", "ev": false, "tier": "deep-cut"},
+      {"t": "The New Teen Titans by Marv Wolfman & George Pérez (Vol. 1)", "lead": "", "n": "The powerhouse team-up that launched Raven, Starfire, and Cyborg into superstardom with soap-opera heart and cosmic stakes.", "ev": false, "tier": "recommended"},
+      {"t": "Teen Titans: The Judas Contract", "lead": "", "n": "Iconic, high-drama showdown pitting the Titans against Deathstroke and a shocking betrayal from within.", "ev": false, "tier": "recommended", "p": 560, "pn": "DC Finest"},
+      {"t": "Swamp Thing by Alan Moore", "lead": "", "n": "Poetic, terrifying gothic masterpiece that reinvented comic horror and introduced John Constantine to the DC Universe.", "ev": false, "tier": "deep-cut", "p": 208, "pn": "Book One"},
+      {"t": "Superman: Whatever Happened to the Man of Tomorrow?", "lead": "", "n": "Alan Moore's bittersweet, legendary farewell to the classic Silver Age Superman on the eve of the DC reboot.", "ev": false, "tier": "essential", "p": 127},
+      {"t": "Crisis on Infinite Earths", "lead": "Major DC reboot", "n": "Every hero across every parallel Earth unites in a desperate, reality-shattering war against the Anti-Monitor.", "ev": true, "tier": "essential", "p": 368}
     ]
   },
   {
