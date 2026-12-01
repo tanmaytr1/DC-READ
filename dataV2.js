@@ -23,7 +23,7 @@ const DATA = [
     ]
   },
   {
-    "emoji": "🕰️", "title": "ERA 2: THE PRE-CRISIS UNIVERSE", "kind": "era", "items": [
+    "emoji": "🕰️", "title": "PRE-CRISIS UNIVERSE", "kind": "era", "items": [
       {"t": "The Fourth World by Jack Kirby", "lead": "", "n": "Cosmic imagination at full blast, introducing Darkseid and the eternal war between New Genesis and Apokolips.", "ev": false, "tier": "deep-cut", "p": 1536, "pn": "Omnibus"},
       {"t": "The Legion of Super-Heroes: The Great Darkness Saga", "lead": "", "n": "Sweeping 31st-century space opera where dozens of futuristic heroes unite against a mysterious, all-powerful ancient evil.", "ev": false, "tier": "deep-cut"},
       {"t": "Green Lantern/Green Arrow by Dennis O'Neil & Neal Adams", "lead": "", "n": "Groundbreaking cross-country road trip where an emerald space cop and a street-level rebel confront real-world social turmoil.", "ev": false, "tier": "deep-cut"},
@@ -35,7 +35,7 @@ const DATA = [
     ]
   },
   {
-    "emoji": "🔥", "title": "ERA 3: CLASSIC MODERN AGE", "kind": "era", "items": [
+    "emoji": "🔥", "title": "ERA 2: CLASSIC MODERN AGE", "kind": "era", "items": [
       {"t": "Shazam!: The Power of Shazam! / Monster Society", "lead": "", "n": "Pure, golden-hearted magic capturing the timeless wonder of young Billy Batson speaking one word to become Earth's Mightiest Mortal.", "ev": false, "tier": "deep-cut"},
       {"t": "Legends", "lead": "", "n": "Darkseid turns the public against Earth's heroes, sparking the birth of the Suicide Squad and a brand-new Justice League.", "ev": false, "tier": "recommended", "p": 168},
       {"t": "Wonder Woman by George Pérez (Vol. 1–2)", "lead": "", "n": "Lush, mythological relaunch weaving Greek gods, ancient monsters, and diplomatic grace into Wonder Woman's gold-standard run.", "ev": false, "tier": "recommended"},
@@ -60,7 +60,7 @@ const DATA = [
     ]
   },
   {
-    "emoji": "🚀", "title": "ERA 4: THE WIDESCREEN & LEGACY AGE (PEAK)", "kind": "era", "items": [
+    "emoji": "🚀", "title": "ERA 3: THE WIDESCREEN & LEGACY AGE (PEAK)", "kind": "era", "items": [
       {"t": "The Flash by Mark Waid", "lead": "", "n": "High-velocity, heartfelt superhero storytelling that invented the Speed Force and cemented Wally West as a generational icon (includes The Return of Barry Allen).", "ev": false, "tier": "essential"},
       {"t": "Green Lantern: Emerald Twilight", "lead": "", "n": "Grief-stricken after the destruction of Coast City, Hal Jordan shatters the Green Lantern Corps—forcing a young artist named Kyle Rayner to carry the last ring.", "ev": false, "tier": "essential", "new": true, "p": 176},
       {"t": "Zero Hour: Crisis in Time", "lead": "", "n": "Time itself begins erasing history from both ends, forcing Earth's heroes to battle an unexpected fallen ally.", "ev": true, "tier": "essential"},
@@ -82,7 +82,7 @@ const DATA = [
     ]
   },
   {
-    "emoji": "🕵", "title": "ERA 5: THE 2000S & THE ROADS TO CRISIS", "kind": "era", "items": [
+    "emoji": "🕵", "title": "ERA 4: THE 2000S & THE ROADS TO CRISIS", "kind": "era", "items": [
       {"t": "Identity Crisis", "lead": "", "n": "A tragedy shatters the superhero community, exposing buried secrets and fracturing trust within the League.", "ev": false, "tier": "essential"},
       {"t": "Countdown to Infinite Crisis #1", "lead": "", "n": "Blue Beetle uncovers a terrifying global conspiracy that sets the entire DC Universe on a collision course.", "ev": false, "tier": "recommended"},
       {"t": "Green Lantern: Rebirth", "lead": "", "n": "High-octane cosmic resurrection that reignites the Green Lantern mythos and launches a legendary decade-long saga.", "ev": false, "tier": "essential"},
@@ -101,14 +101,14 @@ const DATA = [
     ]
   },
   {
-    "emoji": "💀", "title": "ERA 6: THE RISE OF FEAR & FINAL CRISIS", "kind": "era", "items": [
+    "emoji": "💀", "title": "ERA 5: THE RISE OF FEAR & FINAL CRISIS", "kind": "era", "items": [
       {"t": "The Sinestro Corps War", "lead": "", "n": "Relentless space-opera warfare as Sinestro's yellow-ring army invades Earth with terrifying recruits.", "ev": false, "tier": "essential"},
       {"t": "Batman R.I.P.", "lead": "", "n": "Surreal, hallucinatory thriller where Bruce Wayne's ultimate backup personality is put to the test against the Black Glove.", "ev": false, "tier": "essential"},
       {"t": "Final Crisis", "lead": "Darkseid conquers Earth and Bruce Wayne vanishes", "n": "Mythic, apocalyptic masterpiece where evil wins—and humanity's last survivors must fight back from the ashes.", "ev": true, "tier": "essential"}
     ]
   },
   {
-    "emoji": "🟢", "title": "ERA 7: THE EMERALD ECLIPSE & BRIGHTEST DAY", "kind": "era", "items": [
+    "emoji": "🟢", "title": "ERA 6: THE EMERALD ECLIPSE & BRIGHTEST DAY", "kind": "era", "items": [
       {"t": "Batwoman: Elegy (Greg Rucka & J.H. Williams III)", "lead": "", "n": "Gorgeous, painterly Gotham noir as Kate Kane steps up as Batwoman while Bruce Wayne is presumed dead and the Batfamily holds the city together.", "ev": false, "tier": "deep-cut", "new": true},
       {"t": "Batman & Robin by Grant Morrison", "lead": "", "n": "Electric dynamic reversal pairing a lighthearted, acrobatic Batman with a lethal, scowling Boy Wonder.", "ev": false, "tier": "essential"},
       {"t": "Wonder Woman by Gail Simone (The Circle)", "lead": "", "n": "Heartfelt, action-packed fan-favorite run balancing Diana's warmth and warrior resolve as hidden Amazon conspiracies and the terrifying Genocide strike.", "ev": false, "tier": "recommended", "p": 816, "pn": "Omnibus"},
@@ -125,7 +125,7 @@ const DATA = [
     ]
   },
   {
-    "emoji": "⚡", "title": "ERA 8: THE NEW 52 (THE HARD RESET)", "kind": "era", "items": [
+    "emoji": "⚡", "title": "ERA 7: THE NEW 52 (THE HARD RESET)", "kind": "era", "items": [
       {"t": "Flashpoint", "lead": "Barry Allen accidentally reboots the entire DC timeline", "n": "Barry wakes up powerless in a nightmarish alternate world where Atlanteans and Amazons are tearing Europe apart.", "ev": true, "tier": "essential"},
       {"t": "Batman: Zero Year", "lead": "", "n": "Sun-drenched, high-stakes survival thriller as a rookie Batman battles the Riddler in a flooded, blacked-out Gotham.", "ev": false, "tier": "essential"},
       {"t": "Justice League: Origin", "lead": "", "n": "Loud, popcorn-movie spectacle as seven strangers clash for the first time while Darkseid's Parademons invade Earth.", "ev": false, "tier": "essential"},
@@ -147,7 +147,7 @@ const DATA = [
     ]
   },
   {
-    "emoji": "🔵", "title": "ERA 9: DC REBIRTH (RESTORING THE PAST)", "kind": "era", "items": [
+    "emoji": "🔵", "title": "ERA 8: DC REBIRTH (RESTORING THE PAST)", "kind": "era", "items": [
       {"t": "DC Universe: Rebirth", "lead": "Classic history and legacy are restored to the timeline", "n": "Heartfelt, hope-filled one-shot as a forgotten speedster races back from the Speed Force to warn of stolen time.", "ev": true, "tier": "essential"},
       {"t": "Batman: I Am Gotham", "lead": "", "n": "Two flying, Superman-level rookies arrive to save Gotham—leaving Batman to wonder if his city still needs him.", "ev": false, "tier": "recommended"},
       {"t": "Watchmen", "lead": "", "n": "The towering, deconstructive murder mystery that changed comics forever—and holds the key to Rebirth's central enigma.", "ev": false, "tier": "essential"},
@@ -165,7 +165,7 @@ const DATA = [
     ]
   },
   {
-    "emoji": "🤘", "title": "ERA 10: DEATH METAL & INFINITE FRONTIER", "kind": "era", "items": [
+    "emoji": "🤘", "title": "ERA 9: DEATH METAL & INFINITE FRONTIER", "kind": "era", "items": [
       {"t": "Dark Nights: Death Metal", "lead": "The high-octane sequel that completely destroys reality", "n": "Wonder Woman leads a rebel resistance across a wasteland Earth ruled by the Batman Who Laughs.", "ev": true, "tier": "essential"},
       {"t": "Infinite Frontier", "lead": "", "n": "Newly restored memories spark a multiversal mystery as heroes patrol the infinite possibilities of the Omniverse.", "ev": false, "tier": "essential"},
       {"t": "Far Sector", "lead": "", "n": "Vibrant, cyberpunk sci-fi mystery starring rookie Lantern Jo Mullein policing a city where emotions are outlawed.", "ev": false, "tier": "deep-cut"},
@@ -178,7 +178,7 @@ const DATA = [
     ]
   },
   {
-    "emoji": "🌄", "title": "ERA 11: DAWN OF DC & ABSOLUTE UNIVERSE", "kind": "era", "items": [
+    "emoji": "🌄", "title": "ERA 10: DAWN OF DC & ABSOLUTE UNIVERSE", "kind": "era", "items": [
       {"t": "Dawn of DC Primer", "lead": "", "n": "The kick-off one-shot launching a bright new era of fresh creative teams, classic legacy teamwork, and looming shadows behind the scenes.", "ev": false, "tier": "recommended"},
       {"t": "Poison Ivy", "lead": "", "n": "Lush, haunting eco-horror road trip as Pamela Isley grapples with humanity, love, and the Green.", "ev": false, "tier": "deep-cut"},
       {"t": "Titans: Beast World", "lead": "", "n": "Beast Boy's powers go haywire against a cosmic threat, turning Earth's population into rampaging animal hybrids.", "ev": false, "tier": "recommended"},
@@ -197,32 +197,32 @@ const DATA = [
   {
     "emoji": "🌟", "title": "STANDALONE / OUT-OF-CONTINUITY", "kind": "sa", "items": [
       {"divider": "CANON-ADJACENT READS — ICONIC FUTURES, SPIRITUAL EPILOGUES & HIGH-CONCEPT COMPANIONS"},
-      {"t": "The Dark Knight Returns", "lead": "", "n": "An aging, 55-year-old Bruce Wayne puts the cape back on to save a dystopian Gotham—and collides with Superman.", "ev": false, "tier": "essential", "tag": "After Era 3"},
-      {"t": "Kingdom Come", "lead": "", "n": "Lushly painted apocalypse-in-the-making where classic icons return to confront ruthless modern vigilantes.", "ev": false, "tier": "essential", "tag": "After Era 4"},
+      {"t": "The Dark Knight Returns", "lead": "", "n": "An aging, 55-year-old Bruce Wayne puts the cape back on to save a dystopian Gotham—and collides with Superman.", "ev": false, "tier": "essential", "tag": "After Era 2"},
+      {"t": "Kingdom Come", "lead": "", "n": "Lushly painted apocalypse-in-the-making where classic icons return to confront ruthless modern vigilantes.", "ev": false, "tier": "essential", "tag": "After Era 3"},
       {"t": "The Kingdom", "lead": "", "n": "Direct sequel to Kingdom Come where Hypertime portals open across realities as a vengeful time-traveler hunts the next generation of heroes.", "ev": false, "tier": "deep-cut", "tag": "After Kingdom Come"},
       {"t": "All-Star Superman", "lead": "", "n": "Radiant, deeply moving masterpiece following Superman as he performs twelve mythic labors in his final year.", "ev": false, "tier": "essential", "tag": "After Era 1"},
-      {"t": "DC: The New Frontier", "lead": "", "n": "Sweeping, gorgeous love letter to the Silver Age bridging Cold War paranoia and the birth of the Justice League.", "ev": false, "tier": "recommended", "tag": "After Era 3 or 4"},
-      {"t": "Batman/Superman: World's Finest", "lead": "", "n": "Mark Waid & Dan Mora's modern retro-continuity flashback adventure set in the classic prime era of the DC Universe.", "ev": false, "tier": "recommended", "tag": "After Era 2"},
-      {"t": "Mister Miracle", "lead": "", "n": "Domestic life in LA collides with cosmic war on Apokolips as escape artist Scott Free tries to escape reality itself.", "ev": false, "tier": "recommended", "tag": "After Era 2"},
-      {"t": "JLA: A League of One", "lead": "", "n": "Lushly painted mythic thriller where a deadly prophecy forces Wonder Woman to defeat the entire Justice League alone to save their lives.", "ev": false, "tier": "recommended", "tag": "After Era 3 or 4", "p": 112},
+      {"t": "DC: The New Frontier", "lead": "", "n": "Sweeping, gorgeous love letter to the Silver Age bridging Cold War paranoia and the birth of the Justice League.", "ev": false, "tier": "recommended", "tag": "After Era 2 or 3"},
+      {"t": "Batman/Superman: World's Finest", "lead": "", "n": "Mark Waid & Dan Mora's modern retro-continuity flashback adventure set in the classic prime era of the DC Universe.", "ev": false, "tier": "recommended", "tag": "After Pre-Crisis"},
+      {"t": "Mister Miracle", "lead": "", "n": "Domestic life in LA collides with cosmic war on Apokolips as escape artist Scott Free tries to escape reality itself.", "ev": false, "tier": "recommended", "tag": "After Pre-Crisis"},
+      {"t": "JLA: A League of One", "lead": "", "n": "Lushly painted mythic thriller where a deadly prophecy forces Wonder Woman to defeat the entire Justice League alone to save their lives.", "ev": false, "tier": "recommended", "tag": "After Era 2 or 3", "p": 112},
       {"t": "Superman: Up in the Sky", "lead": "", "n": "Uplifting, episodic space odyssey showing why Superman will cross the entire galaxy just to save one kidnapped child.", "ev": false, "tier": "recommended", "tag": "After Era 1"},
-      {"t": "Strange Adventures", "lead": "", "n": "Tense, dual-timeline sci-fi thriller interrogating the dark moral cost of a space hero's greatest victory.", "ev": false, "tier": "deep-cut", "tag": "After Era 1 or 5"},
+      {"t": "Strange Adventures", "lead": "", "n": "Tense, dual-timeline sci-fi thriller interrogating the dark moral cost of a space hero's greatest victory.", "ev": false, "tier": "deep-cut", "tag": "After Era 1 or 4"},
       {"t": "Wonder Woman: Historia", "lead": "", "n": "Jaw-droppingly illustrated mythic tragedy revealing the secret history of the Amazons before Diana was born.", "ev": false, "tier": "deep-cut"},
 
       {"divider": "TRUE ELSEWORLDS — ALTERNATE TIMELINES & REIMAGINED ORIGINS"},
       {"t": "Superman: Red Son", "lead": "", "n": "Brilliant Cold War \"What If?\" imagining how history bends when Kal-El's rocket lands in 1930s Ukraine instead of Kansas.", "ev": false, "tier": "recommended", "tag": "After Era 1"},
-      {"t": "Batman: White Knight", "lead": "", "n": "Clever role-reversal thriller where a cured Jack Napier runs for Gotham politics to expose Batman as the city's true menace.", "ev": false, "tier": "recommended", "tag": "After Era 1 or 3"},
+      {"t": "Batman: White Knight", "lead": "", "n": "Clever role-reversal thriller where a cured Jack Napier runs for Gotham politics to expose Batman as the city's true menace.", "ev": false, "tier": "recommended", "tag": "After Era 1 or 2"},
       {"t": "Batman: Gotham by Gaslight", "lead": "", "n": "Moody Victorian-era Elseworlds mystery pitting a steam-age Dark Knight against history's most infamous killer.", "ev": false, "tier": "deep-cut", "tag": "After Era 1"},
       {"t": "Wonder Woman: Dead Earth", "lead": "", "n": "Visceral, kinetic post-apocalyptic epic with explosive inkwork as Diana awakens centuries later to protect humanity's last survivors.", "ev": false, "tier": "recommended", "tag": "Anytime", "p": 200},
       {"t": "Green Lantern: Earth One (Vol. 1–2)", "lead": "", "n": "Grounded, hard-sci-fi reinvention following astronaut Hal Jordan as he uncovers a mysterious power ring and a fallen galactic Corps.", "ev": false, "tier": "deep-cut", "tag": "Anytime", "p": 288},
       {"t": "Hawkworld by Timothy Truman", "lead": "", "n": "Gritty, socially charged sci-fi reinvention turning Thanagar into a stark allegory of empire, privilege, and rebellion.", "ev": false, "tier": "deep-cut", "tag": "After Era 1"},
 
       {"divider": "CRIME / NOIR ONE-OFFS — GROUNDED THRILLERS & PSYCHOLOGICAL DARK CORNERS"},
-      {"t": "Batman: Arkham Asylum – A Serious House on Serious Earth", "lead": "", "n": "Surreal, nightmarish mixed-media psychological horror as Batman enters a riot-torn Arkham Asylum to confront its darkest inmates.", "ev": false, "tier": "recommended", "tag": "After Era 3", "p": 216},
+      {"t": "Batman: Arkham Asylum – A Serious House on Serious Earth", "lead": "", "n": "Surreal, nightmarish mixed-media psychological horror as Batman enters a riot-torn Arkham Asylum to confront its darkest inmates.", "ev": false, "tier": "recommended", "tag": "After Era 2", "p": 216},
       {"t": "Green Arrow: The Longbow Hunters", "lead": "", "n": "Grounded, hard-boiled crime thriller that strips Oliver Queen down to bow, arrows, and grit in the rain-soaked streets of Seattle.", "ev": false, "tier": "recommended", "tag": "After Era 1", "p": 160},
-      {"t": "The Human Target", "lead": "", "n": "Sun-drenched, stylish murder mystery where a poisoned bodyguard has twelve days to find his killer among the JLI.", "ev": false, "tier": "deep-cut", "tag": "After Era 3"},
+      {"t": "The Human Target", "lead": "", "n": "Sun-drenched, stylish murder mystery where a poisoned bodyguard has twelve days to find his killer among the JLI.", "ev": false, "tier": "deep-cut", "tag": "After Era 2"},
       {"t": "Joker", "lead": "", "n": "Raw, street-level crime noir told through the eyes of a low-level henchman riding shotgun with the Clown Prince.", "ev": false, "tier": "deep-cut", "tag": "After Era 1"},
-      {"t": "Batman/Catwoman", "lead": "", "n": "Intimate, time-jumping noir romance exploring the lifelong bond between Bruce Wayne, Selina Kyle, and the Joker.", "ev": false, "tier": "deep-cut", "tag": "After Era 9"},
+      {"t": "Batman/Catwoman", "lead": "", "n": "Intimate, time-jumping noir romance exploring the lifelong bond between Bruce Wayne, Selina Kyle, and the Joker.", "ev": false, "tier": "deep-cut", "tag": "After Era 8"},
 
       {"divider": "VERTIGO CLASSICS — MATURE, CREATOR-DRIVEN DARK FANTASY & SCI-FI"},
       {"t": "Sandman by Neil Gaiman", "lead": "", "n": "Landmark dark-fantasy epic following Morpheus, Lord of Dreams, as he rebuilds his kingdom after decades of captivity.", "ev": false, "tier": "essential", "tag": "Anytime"},
