@@ -72,6 +72,22 @@ function eraKindClass(e) {
   return '';
 }
 
+function renderPrep(prep) {
+  if (!prep) return '';
+  const sections = prep.sections.map(s => `
+    <div class="prep-sec">
+      <h4>${esc(s.h)}</h4>
+      <p>${esc(s.b)}</p>
+    </div>`).join('');
+  return `<span class="prep-wrap" data-prep>
+    <span class="badge b-prep" role="button" tabindex="0">📖 Read Before</span>
+    <div class="prep-pop">
+      <div class="prep-head">${esc(prep.title)}</div>
+      ${sections}
+    </div>
+  </span>`;
+}
+
 function build() {
   el('erabar').innerHTML = DATA.map(e => `<button class="erabtn" data-e="${e.id}" data-kind="${esc(e.kind || 'era')}">${e.emoji} ${esc(eraBarLabel(e))}<i></i></button>`).join('');
   el('main').innerHTML = DATA.map(e => `
@@ -92,7 +108,7 @@ function card(e, r) {
   const tierLabel = TIER_LABELS[tier] || tier;
   return `<div class="card ${r.ev ? 'ev' : ''} ${r.new ? 'new' : ''} ${r.indentable ? 'indent' : ''}" data-id="${r.id}" data-text="${esc((r.t + ' ' + r.lead + ' ' + r.n + ' ' + tierLabel + ' ' + (r.tag || '')).toLowerCase())}">
     <div class="cb">${CHECK}</div>
-    <div class="info"><h3>${esc(r.t)}<span class="badge b-tier-${esc(tier)}">${esc(tierLabel)}</span>${r.tag ? `<span class="badge b-tag">${esc(r.tag)}</span>` : ''}${r.ev ? '<span class="badge b-ev">Key event</span>' : ''}${r.p ? `<span class="badge b-pg">📖 ${r.p.toLocaleString()} pages${r.pn ? ' · ' + esc(r.pn) : ''}</span>` : ''}</h3>
+    <div class="info"><h3>${esc(r.t)}${renderPrep(r.prep)}<span class="badge b-tier-${esc(tier)}">${esc(tierLabel)}</span>${r.tag ? `<span class="badge b-tag">${esc(r.tag)}</span>` : ''}${r.ev ? '<span class="badge b-ev">Key event</span>' : ''}${r.p ? `<span class="badge b-pg">📖 ${r.p.toLocaleString()} pages${r.pn ? ' · ' + esc(r.pn) : ''}</span>` : ''}</h3>
     <p>${r.lead ? `<b>${esc(r.lead)}</b> — ` : ''}${esc(r.n)}</p></div></div>`;
 }
 
@@ -168,6 +184,16 @@ el('main').addEventListener('click', ev => {
     refresh();
     return;
   }
+  const prep = ev.target.closest('[data-prep]');
+  if (prep) {
+    ev.stopPropagation();
+    if (ev.target.closest('.b-prep')) {
+      const wasOpen = prep.classList.contains('open');
+      document.querySelectorAll('[data-prep].open').forEach(p => p.classList.remove('open'));
+      if (!wasOpen) prep.classList.add('open');
+    }
+    return;
+  }
   const c = ev.target.closest('.card');
   if (c) {
     const id = c.dataset.id;
@@ -226,6 +252,12 @@ document.addEventListener('keydown', e => {
   if (e.key === '/' && document.activeElement !== el('q')) {
     e.preventDefault();
     el('q').focus();
+  }
+});
+
+document.addEventListener('click', ev => {
+  if (!ev.target.closest('[data-prep]')) {
+    document.querySelectorAll('[data-prep].open').forEach(p => p.classList.remove('open'));
   }
 });
 

@@ -131,4 +131,29 @@ details.main-guide[open] summary::after{transform:rotate(180deg)}
 footer{text-align:center;color:var(--muted);font-size:.8rem;margin-top:50px}
 .toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%) translateY(80px);background:var(--gold);color:#3a2a00;font-family:Bangers;letter-spacing:.06em;font-size:1.2rem;padding:10px 22px;border-radius:12px;border:3px solid #000;box-shadow:4px 4px 0 #000;transition:.35s;z-index:50}
 .toast.show{transform:translateX(-50%) translateY(0)}
+
+/* Read-before hover/tap briefing */
+.prep-wrap{position:relative;display:inline-flex;align-items:center}
+.b-prep{background:linear-gradient(135deg,rgba(255,200,61,.24),rgba(224,36,58,.24));border:1px solid var(--gold);color:var(--gold);cursor:pointer;display:inline-flex;align-items:center;gap:5px;transition:.15s}
+.b-prep:hover,.prep-wrap:hover .b-prep,.prep-wrap.open .b-prep{background:var(--gold);color:#241900;box-shadow:0 0 12px rgba(255,200,61,.45)}
+
+.prep-pop{position:absolute;left:0;top:calc(100% + 10px);width:min(460px,86vw);max-height:420px;overflow-y:auto;z-index:40;
+  background:linear-gradient(180deg,#122249,#091228);border:2px solid var(--gold);border-radius:14px;padding:16px 18px;
+  box-shadow:6px 6px 0 #000,0 14px 34px rgba(0,0,0,.75);
+  opacity:0;visibility:hidden;transform:translateY(6px);transition:opacity .18s ease,transform .18s ease,visibility .18s;
+  font-family:Inter,system-ui,sans-serif;font-weight:400;text-transform:none;letter-spacing:normal;line-height:1.5;color:#dbe6ff;cursor:default}
+.prep-wrap:hover .prep-pop,.prep-wrap.open .prep-pop{opacity:1;visibility:visible;transform:translateY(0)}
+.prep-pop::before{content:"";position:absolute;top:-12px;left:0;right:0;height:12px}
+
+.prep-head{font-family:Bangers,Impact,sans-serif;font-size:1.35rem;letter-spacing:.05em;color:var(--gold);
+  border-bottom:2px solid rgba(255,200,61,.35);padding-bottom:8px;margin-bottom:12px;
+  text-shadow:2px 2px 0 #000}
+.prep-sec{background:rgba(7,13,28,.65);border-left:3px solid var(--red);border-radius:8px;padding:9px 12px;margin-bottom:9px}
+.prep-sec:last-child{margin-bottom:0}
+.prep-sec h4{font-family:Oswald,sans-serif;font-size:.86rem;letter-spacing:.06em;text-transform:uppercase;color:#7db8ff;margin-bottom:3px}
+.prep-sec p{font-size:.83rem;color:#c9d6f2;margin:0}
+
+@media(max-width:600px){
+  .prep-pop{position:fixed;left:14px;right:14px;top:auto;bottom:18px;width:auto;max-height:70vh}
+}
 @media(max-width:560px){.eh .mark{display:none}.card.indent{margin-left:10px}}
