@@ -80,7 +80,7 @@ function renderPrep(prep) {
       <p>${esc(s.b)}</p>
     </div>`).join('');
   return `<span class="prep-wrap" data-prep>
-    <span class="badge b-prep" role="button" tabindex="0">📖 Read Before</span>
+    <span class="badge b-prep" role="button" tabindex="0">${esc(prep.label || '📖 Read Before')}</span>
     <div class="prep-pop">
       <div class="prep-head">${esc(prep.title)}</div>
       ${sections}
